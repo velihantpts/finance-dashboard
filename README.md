@@ -1,4 +1,4 @@
-# FinanceHub — Treasury Dashboard
+# FinanceHub: Treasury Dashboard
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev/)
@@ -8,34 +8,34 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql)](https://postgresql.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-A full-featured **enterprise treasury management dashboard** built with modern web technologies. Real-time financial analytics, risk management, transaction processing, and team collaboration — all in a polished, production-ready interface.
+A full-featured **enterprise treasury management dashboard** built with modern web technologies. Real-time financial analytics, risk management, transaction processing, and team collaboration, all in a polished, production-ready interface.
 
 ## Features
 
 ### Core
-- **KPI Dashboard** — Real-time AUM, revenue, clients, and transaction metrics with animated counters
-- **Interactive Charts** — Revenue trends, portfolio allocation (pie + treemap), risk assessment, profit analysis, heatmap, funnel
-- **Transaction Management** — CRUD operations, search, filter, pagination, CSV/PDF export
-- **Risk Management** — Risk scores, category breakdown, trend analysis
-- **Reports** — Scheduled reports with DB-backed CRUD, CSV and PDF export
+- **KPI Dashboard**: Real-time AUM, revenue, clients, and transaction metrics with animated counters
+- **Interactive Charts**: Revenue trends, portfolio allocation (pie + treemap), risk assessment, profit analysis, heatmap, funnel
+- **Transaction Management**: CRUD operations, search, filter, pagination, CSV/PDF export
+- **Risk Management**: Risk scores, category breakdown, trend analysis
+- **Reports**: Scheduled reports with DB-backed CRUD, CSV and PDF export
 
 ### Technical Highlights
-- **Authentication** — NextAuth v5 with JWT strategy, role-based access (admin/analyst/viewer)
-- **RBAC** — Permission-based authorization with `RoleGate` component
-- **Real-time Notifications** — Server-Sent Events (SSE) with auto-reconnect
-- **AI Insights** — Rule-based financial analysis engine (no external API dependency)
-- **Audit Log** — Activity tracking with timeline view
-- **Command Palette** — Ctrl+K spotlight search with keyboard navigation
-- **Keyboard Shortcuts** — Chord-based navigation (G→D, G→A, etc.)
-- **Onboarding Tour** — Interactive 7-step tour with spotlight overlay for first-time users
-- **Drag & Drop** — Reorderable dashboard sections with `@dnd-kit`
-- **Theme System** — Dark/Light with circular reveal animation (View Transition API)
-- **i18n** — Full English/Turkish support
-- **PWA** — Installable progressive web app with manifest
-- **Page Transitions** — Smooth animated route transitions with Framer Motion
-- **Mobile Responsive** — Bottom navigation bar, responsive layouts
-- **Rate Limiting** — In-memory API rate limiter
-- **Error Boundaries** — Custom error and 404 pages with auto-retry
+- **Authentication**: NextAuth v5 with JWT strategy, role-based access (admin/analyst/viewer)
+- **RBAC**: Permission-based authorization with `RoleGate` component
+- **Real-time Notifications**: Server-Sent Events (SSE) with auto-reconnect
+- **AI Insights**: Rule-based financial analysis engine (no external API dependency)
+- **Audit Log**: Activity tracking with timeline view
+- **Command Palette**: Ctrl+K spotlight search with keyboard navigation
+- **Keyboard Shortcuts**: Chord-based navigation (G→D, G→A, etc.)
+- **Onboarding Tour**: Interactive 7-step tour with spotlight overlay for first-time users
+- **Drag & Drop**: Reorderable dashboard sections with `@dnd-kit`
+- **Theme System**: Dark/Light with circular reveal animation (View Transition API)
+- **i18n**: Full English/Turkish support
+- **PWA**: Installable progressive web app with manifest
+- **Page Transitions**: Smooth animated route transitions with Framer Motion
+- **Mobile Responsive**: Bottom navigation bar, responsive layouts
+- **Rate Limiting**: In-memory API rate limiter
+- **Error Boundaries**: Custom error and 404 pages with auto-retry
 
 ## Tech Stack
 
